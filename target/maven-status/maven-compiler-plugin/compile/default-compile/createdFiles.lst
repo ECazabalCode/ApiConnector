@@ -1,0 +1,3 @@
+com\example\apiconector\ApiProcessor.class
+com\example\apiconector\WebClient.class
+com\example\apiconector\GetRequest.class
